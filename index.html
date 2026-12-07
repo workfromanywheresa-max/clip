@@ -11,13 +11,18 @@
     box-sizing: border-box;
 }
 
-body {
+html, body {
     margin: 0;
-    padding: 20px 15px;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    padding: 10px;
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #111, #292039);
     color: white;
-    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -26,50 +31,49 @@ body {
 .container {
     max-width: 450px;
     width: 100%;
-    padding: 25px 22px;
+    padding: 16px 18px;
     background: #1d1d25;
     border-radius: 18px;
     text-align: center;
 }
 
 h1 {
-    font-size: 28px;
+    font-size: 25px;
     color: #ffcc66;
-    margin-top: 0;
-    margin-bottom: 15px;
+    margin: 0 0 10px;
 }
 
 .message {
     color: #eee;
-    line-height: 1.5;
-    font-size: 15px;
-    margin-bottom: 18px;
+    line-height: 1.35;
+    font-size: 14px;
+    margin-bottom: 10px;
 }
 
 .link {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 14px;
-    padding: 15px;
-    margin: 11px 0;
+    gap: 12px;
+    padding: 10px;
+    margin: 7px 0;
     border-radius: 10px;
     background: #343440;
     color: white;
     text-decoration: none;
     font-weight: bold;
-    font-size: 17px;
+    font-size: 16px;
     transition: 0.3s;
 }
 
 .link:hover {
     background: #55556a;
-    transform: scale(1.03);
+    transform: scale(1.02);
 }
 
 .logo {
-    width: 28px;
-    height: 28px;
+    width: 24px;
+    height: 24px;
     object-fit: contain;
 }
 
@@ -80,8 +84,41 @@ h1 {
 
 footer {
     color: #aaa;
-    margin-top: 18px;
-    font-size: 14px;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+@media (max-height: 650px) {
+    .container {
+        padding: 10px 14px;
+    }
+
+    h1 {
+        font-size: 21px;
+        margin-bottom: 6px;
+    }
+
+    .message {
+        font-size: 12px;
+        line-height: 1.25;
+        margin-bottom: 6px;
+    }
+
+    .link {
+        padding: 7px;
+        margin: 5px 0;
+        font-size: 14px;
+    }
+
+    .logo {
+        width: 20px;
+        height: 20px;
+    }
+
+    footer {
+        margin-top: 6px;
+        font-size: 11px;
+    }
 }
 </style>
 </head>
@@ -94,50 +131,36 @@ footer {
 
 <div class="message">
     Hey everyone! 🙏❤️
-
-    <br><br>
-
+    <br>
     I have posted the <strong>SAME VIDEO</strong> on all five social media platforms below.
-
-    <br><br>
-
-    I kindly ask you to please visit <span class="please">ALL FIVE PLATFORMS</span> and engage with my video.
-
-    <br><br>
-
+    I kindly ask you to visit <span class="please">ALL FIVE PLATFORMS</span> and engage with my video.
     Please watch, like, leave a genuine comment and share where possible.
-
-    <br><br>
-
-    <strong>Please don't stop after visiting just one platform!</strong> Every bit of support on each platform means so much to me.
-
-    <br><br>
-
-    I would really appreciate your time and support. Thank you so much! ❤️🙏
+    <strong>Please don't stop after visiting just one platform!</strong>
+    Every bit of support means so much to me. Thank you! ❤️🙏
 </div>
 
 <a class="link" href="https://vt.tiktok.com/ZSsTXNTEe/" target="_blank" rel="noopener noreferrer">
-<img class="logo" src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok logo">
+<img class="logo" src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok">
 TikTok
 </a>
 
 <a class="link" href="https://www.instagram.com/reel/Dgpc_uuIfSc/?bqrl=cGZ6aDl0ano3YTBo" target="_blank" rel="noopener noreferrer">
-<img class="logo" src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram logo">
+<img class="logo" src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
 Instagram
 </a>
 
 <a class="link" href="https://youtube.com/shorts/6f8Ts3eWVus?si=M9LmgnOiFsY4Ak9A" target="_blank" rel="noopener noreferrer">
-<img class="logo" src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube logo">
+<img class="logo" src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube">
 YouTube Shorts
 </a>
 
 <a class="link" href="https://x.com/thabo1_sa/status/2129922956725821664?a=lwYGZMNR_XbKYvwfOBU&s=19" target="_blank" rel="noopener noreferrer">
-<img class="logo" src="https://cdn.simpleicons.org/x/FFFFFF" alt="X logo">
+<img class="logo" src="https://cdn.simpleicons.org/x/FFFFFF" alt="X">
 X (Twitter)
 </a>
 
 <a class="link" href="https://www.facebook.com/share/r/1EqFB9WgAK/" target="_blank" rel="noopener noreferrer">
-<img class="logo" src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook logo">
+<img class="logo" src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook">
 Facebook
 </a>
 
